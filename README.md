@@ -6,6 +6,6 @@ Parashurama Jayanti 2027 is on Saturday, 8 May (Drik Panchang uses the Pradosh r
 
 `akshaya-tritiya-2027-muhurat.csv`: 11 Indian cities, read from Drik Panchang on 18 Dec 2026. Times can differ by place; check a local panchang.
 
-Hindi explanation, the 8 vs 9 May difference and puja steps: https://vishnusahasranamam.in/akshaya-tritiya-2027/
+Hindi explanation, the 8 vs 9 May difference and puja steps: https://vishnusahasranamam.in/akshaya-tritiya/
 
 Licence: CC BY 4.0. Credit: vishnusahasranamam.in.
